@@ -1054,7 +1054,31 @@ textarea:focus {
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .hero-curtain-stage > #header-carousel {
-        position: relative;
+    .hero-curtain-stage > #header-carousel,
+    .mid-curtain-stage > .mid-curtain-bg {
+        position: relative !important;
     }
+}
+
+/*** Mid-Page Sticky Curtain Reveal ***/
+.mid-curtain-stage {
+    position: relative;
+}
+
+.mid-curtain-stage > .mid-curtain-bg {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background: linear-gradient(rgba(15, 66, 41, 0.72), rgba(15, 66, 41, 0.78)),
+                url('../img/gallery-mordern-farm1.jpg') center center / cover no-repeat;
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+}
+
+.mid-curtain-over {
+    position: relative;
+    z-index: 2;
+    background-color: #ffffff;
+    box-shadow: 0 -16px 40px rgba(0, 0, 0, 0.22);
 }
